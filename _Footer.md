@@ -1,1 +1,1 @@
-Copyright Mageroni@2022
+Copyright GitHub@2022
