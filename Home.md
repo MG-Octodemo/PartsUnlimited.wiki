@@ -6,7 +6,7 @@ Use this lab to provision a scrum based team project containing sample work item
 
 ### PartsUnlimited - Key Features
 
-* Works with Visual Studio 2017
+* Works with Visual Studio 2021
 * ASP.NET 5 support for Linux and Mono
 * Modern HTML5 responsive layout using bootstrap for mobile, tablet, and PC
 * Includes a Dockerfile and sample publishing profile to publish to a Docker container
